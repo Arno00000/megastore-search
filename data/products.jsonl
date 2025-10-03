@@ -1,0 +1,6 @@
+{"id":5,"name":"Kindle Paperwhite","brand":"Amazon","category":"ebooks","tags":["leitura"],"price":650.0,"attrs":{"cor":"preto"}}
+{"id":2,"name":"Galaxy S23","brand":"Samsung","category":"smartphones","tags":["android"],"price":4599.0,"attrs":{"cor":"branco","memoria":"256gb"}}
+{"id":3,"name":"PlayStation 5","brand":"Sony","category":"games","tags":["console"],"price":3999.0,"attrs":{"cor":"branco"}}
+{"id":4,"name":"Notebook Dell XPS 13","brand":"Dell","category":"notebooks","tags":["windows"],"price":7200.0,"attrs":{"ssd":"512gb","ram":"16gb"}}
+{"id":1,"name":"iPhone 15 128GB","brand":"Apple","category":"smartphones","tags":["ios"],"price":7399.0,"attrs":{"cor":"preto","memoria":"128gb"}}
+{"id":6,"name":"Echo Dot","brand":"Amazon","category":"smarthome","tags":[],"price":399.0,"attrs":{}}

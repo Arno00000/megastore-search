@@ -1,0 +1,13 @@
+# Ignora a pasta de build do Cargo
+/target
+
+# Arquivos de backup de Rust
+**/*.rs.bk
+
+# IDEs / editores
+.vscode/
+.idea/
+.DS_Store
+
+# Arquivos de sistema
+Thumbs.db
